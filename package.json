@@ -1,0 +1,22 @@
+{
+  "name": "recicla-dao",
+  "version": "1.0.0",
+  "description": "MVP do protocolo descentralizado de reciclagem - RecilaDAO",
+  "scripts": {
+    "compile":       "hardhat compile",
+    "test":          "hardhat test",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "audit:slither": "slither . --solc-remaps @openzeppelin=node_modules/@openzeppelin @chainlink=node_modules/@chainlink",
+    "node":          "hardhat node"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.22.0",
+    "slither-analyzer": "^0.10.0"
+  },
+  "dependencies": {
+    "@chainlink/contracts": "^1.1.1",
+    "@openzeppelin/contracts": "^5.0.2",
+    "dotenv": "^16.4.5"
+  }
+}
